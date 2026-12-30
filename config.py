@@ -1,0 +1,18 @@
+S0 = 100
+K = 100
+RISK_FREE_RATE = 0.05
+VOLATILITY = 0.20
+MATURITY = 1.0
+
+SIMULATION_COUNTS = [
+    100,
+    500,
+    1000,
+    5000,
+    10000,
+    50000,
+    100000,
+    500000,
+]
+
+RANDOM_SEED = 42
